@@ -8,8 +8,8 @@ gwt-time is separate into several modules:
 | --- | --- | --- | --- |
 | ✔ | ❌ | ❌ | +**0kB** |
 | ✔ | ❌ | ✔ | +**10kB** |
-| ✔ | ✔ | ❌ | +**122kB** |
-| ✔ | ✔ | ✔ | +**132kB** |
+| ✔ | ✔ | ❌ | +**92kB** |
+| ✔ | ✔ | ✔ | +**102kB** |
 
 For the general users, I recommend using the full set (TZDB + CLDR locales) 
 
