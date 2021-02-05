@@ -76,7 +76,7 @@ See `demo.time03` module for the complete example.
 |Locale.getAvailableLocales()|**19** (base + CLDR)|
 |DecimalStyle.getAvailableLocales()|**18** (supported by browser Intl implementation)|
 |DateTimeFormatStyleProvider.getAvailableLocales()|**18** (supported by browser Intl implementation)|
-In the demo application, it takes _122Kb_ more - **327kB** (1.7MB uncompressed) 
+In the demo application, it takes _92Kb_ more - **297kB** (1.6MB uncompressed) 
 
 ### Full set with CLDR locations and TZDB
 To use all java.util.time classes and all CLDR location, you need to add the following dependency:
@@ -103,4 +103,4 @@ See `demo.time04` module for the complete example.
 |Locale.getAvailableLocales()|**780** (base + CLDR)|
 |DecimalStyle.getAvailableLocales()|**397** (supported by browser Intl implementation)|
 |DateTimeFormatStyleProvider.getAvailableLocales()|**406** (supported by browser Intl implementation)|
-In the demo application, it takes _132Kb_ more - **337kB** (1.7MB uncompressed) 
+In the demo application, it takes _102Kb_ more - **307kB** (1.6MB uncompressed) 
